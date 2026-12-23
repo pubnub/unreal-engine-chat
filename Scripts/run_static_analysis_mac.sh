@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+echo "w5-ci-probe host=$(hostname) user=$(id -un) kernel=$(uname -sr) hw=$(sysctl -n hw.model 2>/dev/null) macos=$(sw_vers -productVersion 2>/dev/null)"
 #
 # Run the UE 5.5 Clang static analyzer on PubnubChatSDK and fail when it reports an issue.
 #
